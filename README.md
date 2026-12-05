@@ -30,7 +30,7 @@ My work ranges from a **multi-user RAG platform** and a **local speech studio** 
 
 <div align="center">
 <a href="https://github.com/Madhavan0409/ai-data-portfolio">
-<img src="assets/knowledge-ai.png" alt="Knowledge AI dashboard" width="100%"/>
+<img src="assets/knowledge-ai.png?v=2" alt="Knowledge AI dashboard" width="100%"/>
 </a>
 </div>
 
@@ -138,7 +138,7 @@ My first regression notebook: linear regression underfits U-shaped data (test R�
 <td width="50%" valign="top">
 
 <a href="https://github.com/Madhavan0409/AI_portfolio">
-<img src="assets/portfolio.png" alt="Portfolio website" width="100%"/>
+<img src="assets/portfolio.png?v=2" alt="Portfolio website" width="100%"/>
 </a>
 
 ### 🖥️ Portfolio Website
